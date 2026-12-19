@@ -6,6 +6,7 @@
   "main": "src/sanitizer.js",
   "scripts": {
     "test": "node --test",
-    "filter:html": "node src/html-filter.js"
+    "filter:html": "node src/html-filter.js",
+    "start": "node src/server.js"
   }
 }

@@ -1,0 +1,11 @@
+{
+  "name": "brand-sanitizer-template",
+  "version": "1.0.0",
+  "description": "Zero-dependency template for scanning and replacing third-party/brand names in HTML, JSON APIs, and AI chat responses",
+  "type": "module",
+  "main": "src/sanitizer.js",
+  "scripts": {
+    "test": "node --test",
+    "filter:html": "node src/html-filter.js"
+  }
+}
